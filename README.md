@@ -18,6 +18,9 @@ Notebook Jupyter untuk mata kuliah **Fundamentals of Data Science**, Program Stu
 | Support Vector Machine | `svm-dataset-penguin.ipynb` | SVM data tabular: margin, support vector, parameter `C`, scaling |
 | Support Vector Machine | `svm-dataset-sms-spam.ipynb` | SVM linear data teks (SMS spam), bobot kata |
 | Support Vector Machine | `svm-dataset-diabetes.ipynb` | SVM prediksi diabetes, `class_weight` untuk data tidak seimbang |
+| Clustering | `k-means-clustering.ipynb` | K-Means: segmentasi pelanggan mall, elbow method |
+| Clustering | `hierarchical-clustering.ipynb` | Hierarchical clustering: dendrogram, agglomerative |
+| Clustering | `dbscan-clustering.ipynb` | DBSCAN: clustering berbasis kepadatan, noise/outlier |
 
 Folder `Naive Bayes` dan `Support Vector Machine` masing-masing menyimpan salinan `diabetes_prediction_dataset.csv.gz` untuk notebook diabetes.
 
